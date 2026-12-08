@@ -1,5 +1,7 @@
-# Miguel Ãngel DurÃ¡n GarcÃ­a
+# ECO-SYS Secrets Management Service
 
-![ Miguel Ãngel DurÃ¡n GarcÃ­a ](https://github.com/midudev.png?size=200)
+**Domain:** Defensive cybersecurity
 
-GitHub profile: https://github.com/midudev
+**Project concept:** Support secure development, asset visibility, access controls, policy checks, privacy, and incident readiness.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
