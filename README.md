@@ -78,3 +78,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-secrets-management-service) | [README](https://github.com/simoouahbiGHALINOA/eco-secrets-management-service#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-secrets-management-service/blob/main/LICENSE)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Secrets Management Service
+
+**About 🧭:** Secrets Management Service is an ECO-SYS project concept 🧩 for Defensive cybersecurity, documented in a dedicated repository.
+
+💡 **Website:** [https://simoouahbighalinoa.github.io/eco-secrets-management-service/](https://simoouahbighalinoa.github.io/eco-secrets-management-service/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🍜
+
+🦚 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
