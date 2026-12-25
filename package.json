@@ -1,5 +1,5 @@
 {
-  "name": "eco-secrets-management-service",
+  "name": "@eco/secrets-management-service",
   "version": "1.0.0",
   "private": true,
   "type": "module",
